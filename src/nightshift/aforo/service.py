@@ -92,7 +92,9 @@ class AforoService:
             self._tickets[qr_code] = ticket
         return ticket
 
-    def seed_synthetic_tickets(self, count: int = 50, event_id: str = "EVT-SYN-001") -> list[SyntheticTicket]:
+    def seed_synthetic_tickets(
+        self, count: int = 50, event_id: str = "EVT-SYN-001"
+    ) -> list[SyntheticTicket]:
         """Genera un lote de entradas sinteticas para pruebas de concurrencia (US-001)."""
         return [
             self.register_ticket(
