@@ -368,7 +368,8 @@ class AforoService:
         connection_ok: bool = True,
         triggered_at: datetime | None = None,
     ) -> EmergencyActionResult:
-        """Activa el cierre de puertas por emergencia tras doble confirmacion de Gerente (US-004)."""
+        """Activa el cierre de puertas por emergencia tras doble confirmacion
+        de Gerente (US-004)."""
         now = triggered_at or datetime.now(timezone.utc)
         with self._lock:
             if actor_role != UserRole.GERENTE:
