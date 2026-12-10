@@ -144,7 +144,10 @@ class AforoService:
                 return ScanResult(
                     qr_code=qr_code,
                     status=ScanStatus.PENDING_OFFLINE,
-                    message="Sin conexion: intento registrado como pendiente hasta confirmar unicidad.",
+                    message=(
+                        "Sin conexion: intento registrado como pendiente "
+                        "hasta confirmar unicidad."
+                    ),
                     icon="clock",
                     admitted=False,
                 )
